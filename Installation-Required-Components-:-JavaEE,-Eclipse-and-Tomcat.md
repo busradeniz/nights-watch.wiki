@@ -31,8 +31,10 @@ To install the Eclipse IDE, unpack the compressed (.zip or .tar.gz) file you dow
 
 3. Open to Terminal and move the unarchived distribution to /usr/local
 
-_`sudo mkdir -p /usr/local`_
-_`sudo mv ~/Downloads/apache-tomcat-8.0.27 /usr/local`_
+```bash
+sudo mkdir -p /usr/local
+sudo mv ~/Downloads/apache-tomcat-8.0.27 /usr/local
+```
 
 4. To make it easy to replace this release with future releases, we are going to create a symbolic link that we are going to use when referring to Tomcat 
 
