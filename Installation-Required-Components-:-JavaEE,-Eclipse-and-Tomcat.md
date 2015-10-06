@@ -11,9 +11,9 @@ _`java -version`_
 
 you'll see java details : 
 
-_`java version "1.7.0_79"_
-_Java(TM) SE Runtime Environment (build 1.7.0_79-b15)_
-_Java HotSpot(TM) 64-Bit Server VM (build 24.79-b02, mixed mode)`_
+_`java version "1.7.0_79"`_
+_`Java(TM) SE Runtime Environment (build 1.7.0_79-b15)`_
+_`Java HotSpot(TM) 64-Bit Server VM (build 24.79-b02, mixed mode)`_
 
 Tomcat 8.x requires Java 7 or later.
 
@@ -30,42 +30,42 @@ To install the Eclipse IDE, unpack the compressed (.zip or .tar.gz) file you dow
 
 3. Open to Terminal and move the unarchived distribution to /usr/local
 
-`sudo mkdir -p /usr/local`
-`sudo mv ~/Downloads/apache-tomcat-8.0.27 /usr/local`
+_`sudo mkdir -p /usr/local`_
+_`sudo mv ~/Downloads/apache-tomcat-8.0.27 /usr/local`_
 
 4. To make it easy to replace this release with future releases, we are going to create a symbolic link that we are going to use when referring to Tomcat 
 
-`sudo rm -f /Library/Tomcat`
-`sudo ln -s /usr/local/apache-tomcat-8.0.26 /Library/Tomcat`
+_`sudo rm -f /Library/Tomcat`_
+_`sudo ln -s /usr/local/apache-tomcat-8.0.26 /Library/Tomcat`_
 
 5. Change ownership of the /Library/Tomcat folder hierarchy:
-`sudo chown -R <your_username> /Library/Tomcat`
+_`sudo chown -R <your_username> /Library/Tomcat`_
 
 
 6. Make all scripts executable:
-`sudo chmod +x /Library/Tomcat/bin/*.sh`
+_`sudo chmod +x /Library/Tomcat/bin/*.sh`_
 
 
 In order to start Tomcat, you should run "startup.sh" 
-_busradeniz:Downloads busradeniz$ /Library/Tomcat/bin/startup.sh _
-_Using CATALINA_BASE:   /Library/Tomcat_
-_Using CATALINA_HOME:   /Library/Tomcat_
-_Using CATALINA_TMPDIR: /Library/Tomcat/temp_
-_Using JRE_HOME:        /Library/Java/JavaVirtualMachines/jdk1.7.0_79.jdk/Contents/Home_
-_Using CLASSPATH:       /Library/Tomcat/bin/bootstrap.jar:/Library/Tomcat/bin/tomcat-juli.jar_
-_Tomcat started._
+_`busradeniz:Downloads busradeniz$ /Library/Tomcat/bin/startup.sh`_
+_`Using CATALINA_BASE:   /Library/Tomcat`_
+_`Using CATALINA_HOME:   /Library/Tomcat`_
+_`Using CATALINA_TMPDIR: /Library/Tomcat/temp`_
+_`Using JRE_HOME:        /Library/Java/JavaVirtualMachines/jdk1.7.0_79.jdk/Contents/Home`_
+_`Using CLASSPATH:       /Library/Tomcat/bin/bootstrap.jar:/Library/Tomcat/bin/tomcat-juli.jar`_
+_`Tomcat started.`_
 
  
 After starting Tomcat, you can see default Tomcat page on your browser (localhost:8080)
 
 To stop Tomcat :  
 
-_busradeniz:Downloads busradeniz$ /Library/Tomcat/bin/shutdown.sh _
-_Using CATALINA_BASE:   /Library/Tomcat_
-_Using CATALINA_HOME:   /Library/Tomcat_
-_Using CATALINA_TMPDIR: /Library/Tomcat/temp_
-_Using JRE_HOME:        /Library/Java/JavaVirtualMachines/jdk1.7.0_79.jdk/Contents/Home_
-_Using CLASSPATH:       /Library/Tomcat/bin/bootstrap.jar:/Library/Tomcat/bin/tomcat-juli.jar_
+_`busradeniz:Downloads busradeniz$ /Library/Tomcat/bin/shutdown.sh `_
+_`Using CATALINA_BASE:   /Library/Tomcat`_
+_`Using CATALINA_HOME:   /Library/Tomcat`_
+_`Using CATALINA_TMPDIR: /Library/Tomcat/temp`_
+_`Using JRE_HOME:        /Library/Java/JavaVirtualMachines/jdk1.7.0_79.jdk/Contents/Home`_
+_`Using CLASSPATH:       /Library/Tomcat/bin/bootstrap.jar:/Library/Tomcat/bin/tomcat-juli.jar`_
 
 
 
