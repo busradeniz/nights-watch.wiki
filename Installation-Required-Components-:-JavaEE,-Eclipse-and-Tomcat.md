@@ -11,9 +11,9 @@ _`java -version`_
 
 you'll see java details : 
 
-_`java version "1.7.0_79"`_
-_`Java(TM) SE Runtime Environment (build 1.7.0_79-b15)`_
-_`Java HotSpot(TM) 64-Bit Server VM (build 24.79-b02, mixed mode)`_
+<p>_`java version "1.7.0_79"`_</p>
+<p>_`Java(TM) SE Runtime Environment (build 1.7.0_79-b15)`_</p>
+<p>_`Java HotSpot(TM) 64-Bit Server VM (build 24.79-b02, mixed mode)`_</p>
 
 Tomcat 8.x requires Java 7 or later.
 
@@ -66,6 +66,5 @@ _`Using CATALINA_HOME:   /Library/Tomcat`_
 _`Using CATALINA_TMPDIR: /Library/Tomcat/temp`_
 _`Using JRE_HOME:        /Library/Java/JavaVirtualMachines/jdk1.7.0_79.jdk/Contents/Home`_
 _`Using CLASSPATH:       /Library/Tomcat/bin/bootstrap.jar:/Library/Tomcat/bin/tomcat-juli.jar`_
-
 
 
