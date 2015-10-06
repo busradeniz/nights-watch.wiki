@@ -11,9 +11,9 @@ _`java -version`_
 
 you'll see java details : 
 
-<p>_`java version "1.7.0_79"`_</p>
-<p>_`Java(TM) SE Runtime Environment (build 1.7.0_79-b15)`_</p>
-<p>_`Java HotSpot(TM) 64-Bit Server VM (build 24.79-b02, mixed mode)`_</p>
+_`java version "1.7.0_79"`_
+_`Java(TM) SE Runtime Environment (build 1.7.0_79-b15)`_
+_`Java HotSpot(TM) 64-Bit Server VM (build 24.79-b02, mixed mode)`_
 
 Tomcat 8.x requires Java 7 or later.
 
