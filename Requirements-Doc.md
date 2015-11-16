@@ -5,18 +5,20 @@
 Fields that are marked with a * are mandatory
 
 ## Requirements : 
-**Req1.1 : **The participant will create a new user on mobile & web applications and will fill out a form containing the following information in order to create a new user.  
+### Req1 : Sign In/Sign Up Requirements
+
+**Req1.1 :** The participant will create a new user on mobile & web applications and will fill out a form containing the following information in order to create a new user.  
 ```          
 email *   
 username * 
 password *   
 ```
 
-**Req1.2 : ** Email verification shall be done by sending a confirmation email to email address which is provided by participant. 
+**Req1.2 :** Email verification shall be done by sending a confirmation email to email address which is provided by participant. 
 	 * System shall send an email to participant’s email address with a web link and random character string.Unless participant verify email account , create user process shall not be completed and participant shall not login to system. 
 
    
-**Req1.3 : **Participant shall login to system on mobile&web applications.  
+**Req1.3 :** Participant shall login to system on mobile&web applications.  
 Following information shall be filled to login operation.
 ``` 
 username *   
@@ -38,7 +40,6 @@ old password *
 new password *      
 ```	
    *  Password fields in mobile and web UI shall display in secure mode.  
-
 
 
 
