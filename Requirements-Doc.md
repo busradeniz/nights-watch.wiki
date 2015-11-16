@@ -5,17 +5,18 @@
 Fields that are marked with a * are mandatory
 
 ## Requirements : 
-### Req1 : Sign In/Sign Up Requirements
+### Requirement1 : Sign In/Sign Up Requirements
 
 **Req1.1 :** The participant will create a new user on mobile & web applications and will fill out a form containing the following information in order to create a new user.  
 ```          
-email *   
-username * 
-password *   
+-[ ]email *   
+     - [ ] (email shall be unique for each user.)
+-[ ]username * 
+-[ ]password *   
 ```
 
 **Req1.2 :** Email verification shall be done by sending a confirmation email to email address which is provided by participant. 
-	 * System shall send an email to participant’s email address with a web link and random character string.Unless participant verify email account , create user process shall not be completed and participant shall not login to system. 
+       -System shall send an email to participant’s email address with a web link and random character string.Unless participant verify email account , create user process shall not be completed and participant shall not login to system. 
 
    
 **Req1.3 :** Participant shall login to system on mobile&web applications.  
@@ -26,8 +27,8 @@ password *
 ```
 
 **Req1.4 :** Mobile and web applications’s login interfaces shall provide a “Remember me” button to participant.  
-	  * If participant check “Remember me” button, applications will store participant’s username and password information to use in next login operations automatically.    
-		 * If automatic login operation fails, application shall return to login interface and request participant’s information again. 
+	  * If participant check “Remember me” button, applications will store participant’s username and password information to use in next login operations automatically.
+                    * If automatic login operation fails, application shall return to login interface and request participant’s information again. 
 	  * If participant does not check “Remember me” button, system will need username and password information to execute login process and will show login interfaces when participant launch applications (mobile&web) at every turn.
 		    
 **Req1.5 :** The system shall provide “forgot password” service to the participant.   
@@ -42,4 +43,4 @@ new password *
    *  Password fields in mobile and web UI shall display in secure mode.  
 
 
-
+### Requirement1 : Sign In/Sign Up Requirements
