@@ -57,10 +57,13 @@ These fields are common for all types of violation.
 ``` 
 - title* 
      - Descriptive sentence about violation, title shall not be longer than 255 character.
+
 - type * 
-     - One of the given types of violation in [TODO].
+     - One of the given types of violation in Req2.2 .
+
 - description
      - Description shall not be longer than 1000 character.
+
 - violation media (photo, video, audio) *
      - Violation media can be a photo, video and audio. It changes according to violation type’s. Detailed information is provided types of violation description in
 
@@ -99,4 +102,95 @@ These fields are common for all types of violation.
 		-not fixed
 		-not violation
 ```
-		
+
+**Req2.2 :**  The participant shall create following types of violation :  
+
+``` 
+1. Kaldırım ranpaları   
+2. Mimari Engeller 
+3. Araba Park Yeri 
+4. Otobüs Durakları 
+5. Şehir Mobilyaları
+6. Binalara Erişim
+7. Bina ici Eşyalar
+8. Aydınlatma
+9. Renkler
+10. iletişim araçları
+11. Anahtar ve prizler
+12. Yangın emniyeti
+13. İşaret ve tabelalar 
+14. Diğer
+```		
+
+     **Req2.2.1 :** The participant shall provide following information in order to create a new "Kaldırım Ranpaları" violation. 
+``` 
+		- slope - _shall be max 1/12._ 
+		- width - _shall be minimum 915mm_ 
+		- surface coating problem - _shall be yes or no_
+		- image * 
+		- video 
+```
+     **Req2.2.2 :** The participant shall provide following information in order to create a new _"Mimari Engeller "_ violation. 
+``` 
+
+```
+
+     **Req2.2.3 :** The participant shall provide following information in order to create a new _"Araba Park Yeri"_ violation. 
+``` 
+
+```
+
+     **Req2.2.4 :** The participant shall provide following information in order to create a new _"Otobüs Durakları"_ violation. 
+``` 
+
+```
+
+     **Req2.2.5 :** The participant shall provide following information in order to create a new _"Şehir Mobilyaları"_ violation. 
+``` 
+
+```
+
+     **Req2.2.6 :** The participant shall provide following information in order to create a new _"Binalara Erişim"_ violation. 
+``` 
+
+```
+
+     **Req2.2.7 :** The participant shall provide following information in order to create a new _"Bina ici Eşyalar"_ violation. 
+``` 
+
+```
+
+     **Req2.2.8 :** The participant shall provide following information in order to create a new _"Aydınlatma"_ violation. 
+``` 
+
+```
+
+     **Req2.2.9 :** The participant shall provide following information in order to create a new _"Renkler"_ violation. 
+``` 
+
+```
+
+     **Req2.2.10 :** The participant shall provide following information in order to create a new _"iletişim araçları"_ violation. 
+``` 
+
+```
+
+     **Req2.2.11 :** The participant shall provide following information in order to create a new _"Anahtar ve prizler"_ violation. 
+``` 
+
+```
+
+     **Req2.2.12 :** The participant shall provide following information in order to create a new _"Yangın emniyeti"_ violation. 
+``` 
+
+```
+
+     **Req2.2.13 :** The participant shall provide following information in order to create a new _"İşaret ve tabelalar "_ violation. 
+``` 
+
+```
+
+     **Req2.2.14 :** The participant shall provide following information in order to create a new _"Diğer"_ violation. 
+``` 
+
+```
