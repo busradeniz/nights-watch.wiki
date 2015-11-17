@@ -50,5 +50,53 @@ password *
    *  Password fields in mobile and web UI shall display in secure mode.  
 
 
-### Requirement1 : Create Violation Requirements
+### Requirement2 : Create Violation Requirements
+**Req2.1 :** The participant shall create a new violation on mobile and web applications and shall fill out a form containing the following information in order to create a new violation :   
+    
+These fields are common for all types of violation.   
+``` 
+- title* 
+     - Descriptive sentence about violation, title shall not be longer than 255 character.
+- type * 
+     - One of the given types of violation in [TODO].
+- description
+     - Description shall not be longer than 1000 character.
+- violation media (photo, video, audio) *
+     - Violation media can be a photo, video and audio. It changes according to violation type’s. Detailed information is provided types of violation description in
 
+- date *
+     - The system shall get current date as violation’s date automatically. The participant shall not identify violation date.
+
+- dangerLevel  
+     - This field is about level of danger that violation causes.Values for dangerLevel : 
+		- low
+		- medium
+		- high
+
+- frequency of occurrence  
+     - Values for frequency of occurrence : 
+		- low
+		- medium
+		- high
+
+- tags 
+     - The participant shall tag the violations. Each violation can have maximum 5 tags.
+
+- latitude *   
+     - The participant shall provide location data. It can be participant’s current location or different place’s location.
+
+- longitude *
+     - The participant shall provide location data. It can be participant’s current location or different place’s location.
+
+- address 
+     - Mobile and web applications shall get the current address from Google Places API, the participant shall be able to change address information.
+
+- status *
+     - Each violation shall has a status. While creating a new violation, system will set it’s status as “new” so the participant shall not need to select any status to create violation. Values of status : 
+		-new 
+		-in progress
+		-fixed
+		-not fixed
+		-not violation
+```
+		
