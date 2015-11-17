@@ -120,9 +120,9 @@ These fields are common for all types of violation.
 12. Yangın emniyeti
 13. İşaret ve tabelalar 
 14. Diğer
-```		
-
-     **Req2.2.1 :** The participant shall provide following information in order to create a new "Kaldırım Ranpaları" violation. 
+```	
+	
+**Req2.2.1 :** The participant shall provide following information in order to create a new "Kaldırım Ranpaları" violation. 
 ``` 
 		- slope - _shall be max 1/12._ 
 		- width - _shall be minimum 915mm_ 
@@ -130,67 +130,104 @@ These fields are common for all types of violation.
 		- image * 
 		- video 
 ```
-     **Req2.2.2 :** The participant shall provide following information in order to create a new _"Mimari Engeller "_ violation. 
+**Req2.2.2 :** The participant shall provide following information in order to create a new _"Mimari Engeller "_ violation. 
 ``` 
 
 ```
 
-     **Req2.2.3 :** The participant shall provide following information in order to create a new _"Araba Park Yeri"_ violation. 
+**Req2.2.3 :** The participant shall provide following information in order to create a new _"Araba Park Yeri"_ violation. 
 ``` 
 
 ```
 
-     **Req2.2.4 :** The participant shall provide following information in order to create a new _"Otobüs Durakları"_ violation. 
+**Req2.2.4 :** The participant shall provide following information in order to create a new _"Otobüs Durakları"_ violation. 
 ``` 
 
 ```
 
-     **Req2.2.5 :** The participant shall provide following information in order to create a new _"Şehir Mobilyaları"_ violation. 
+**Req2.2.5 :** The participant shall provide following information in order to create a new _"Şehir Mobilyaları"_ violation. 
 ``` 
 
 ```
 
-     **Req2.2.6 :** The participant shall provide following information in order to create a new _"Binalara Erişim"_ violation. 
+**Req2.2.6 :** The participant shall provide following information in order to create a new _"Binalara Erişim"_ violation. 
 ``` 
 
 ```
 
-     **Req2.2.7 :** The participant shall provide following information in order to create a new _"Bina ici Eşyalar"_ violation. 
+**Req2.2.7 :** The participant shall provide following information in order to create a new _"Bina ici Eşyalar"_ violation. 
 ``` 
 
 ```
 
-     **Req2.2.8 :** The participant shall provide following information in order to create a new _"Aydınlatma"_ violation. 
+**Req2.2.8 :** The participant shall provide following information in order to create a new _"Aydınlatma"_ violation. 
 ``` 
 
 ```
 
-     **Req2.2.9 :** The participant shall provide following information in order to create a new _"Renkler"_ violation. 
+**Req2.2.9 :** The participant shall provide following information in order to create a new _"Renkler"_ violation. 
 ``` 
 
 ```
 
-     **Req2.2.10 :** The participant shall provide following information in order to create a new _"iletişim araçları"_ violation. 
+**Req2.2.10 :** The participant shall provide following information in order to create a new _"iletişim araçları"_ violation. 
 ``` 
 
 ```
 
-     **Req2.2.11 :** The participant shall provide following information in order to create a new _"Anahtar ve prizler"_ violation. 
+**Req2.2.11 :** The participant shall provide following information in order to create a new _"Anahtar ve prizler"_ violation. 
 ``` 
 
 ```
 
-     **Req2.2.12 :** The participant shall provide following information in order to create a new _"Yangın emniyeti"_ violation. 
+**Req2.2.12 :** The participant shall provide following information in order to create a new _"Yangın emniyeti"_ violation. 
 ``` 
 
 ```
 
-     **Req2.2.13 :** The participant shall provide following information in order to create a new _"İşaret ve tabelalar "_ violation. 
+**Req2.2.13 :** The participant shall provide following information in order to create a new _"İşaret ve tabelalar "_ violation. 
 ``` 
 
 ```
 
-     **Req2.2.14 :** The participant shall provide following information in order to create a new _"Diğer"_ violation. 
+**Req2.2.14 :** The participant shall provide following information in order to create a new _"Diğer"_ violation. 
 ``` 
 
 ```
+
+
+### Requirement3 : Update Violation Requirements
+**Req 3.1 :** The participant shall edit all information about any existing violation or add missing fields.
+``` 
+- title*   
+- type * 
+- description
+- violation media (photo, video, audio) *
+- dangerLevel  
+		- low
+		- medium
+		- high
+- frequency of occurrence   
+		- low
+		- medium
+		- high
+- tags 
+- latitude *   
+- longitude *
+- address
+- status *
+		-new 
+		-in progress
+		-fixed
+		-not fixed
+		-not violation
+- all specific fields of each type of violation which are defined in Req2.1.X sections
+```
+
+**Req 3.2 :** The system shall provide _"last update"_ and _"last updater"_ information to the participant.   
+     
+**Req 3.4 :** The participant shall change status. There shall not be any constraint between violation’s status. 
+
+**Req 3.5 :** The participant shall provide violation media (photo, video or audio , it can be changed according to type of violation) while changing a violation’s status as fixed.  The system shall not allow the participant to set fixed unless he/she upload a media.   
+
+(Required media according to types of violation information is provided Req2.1.X sections)  
