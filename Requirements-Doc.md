@@ -292,7 +292,7 @@ These fields are common for all types of violation.
 **Req5.2 :**  Display violation interface on mobile and web applications shall allow to enter comment or like violation . Comments and like operations requirements are given at [TODO]
 
 
-**Req5.3 :**  Display violation interface on mobile and web applications shall allow to edit violation. Update violation given in [Requirement3 : Update Violation Requirements](#Requirement3 : Update Violation Requirements)
+**Req5.3 :**  Display violation interface on mobile and web applications shall allow to edit violation. Update violation given in [Requirement3 : Update Violation Requirements](#requirement3--update-violation-requirements)
 
 **Req5.4 :** Display violation interface on mobile and web applications shall allow to delete violation according to details in [TODO]
 
@@ -300,3 +300,57 @@ These fields are common for all types of violation.
 
 **Req5.6 :** Display violation interface on mobile and web applications shall allow to share violation on social media platforms. 
 
+
+
+### Requirement6 : Delete Violation Requirements
+**Req6.1 :** The system shall not allow to delete any violation on mobile and web applications.   
+  
+**Req6.2 :** The participant shall be able to delete her/his own violation in 10 minutes after creating it. 
+
+**Req6.3 :** The Admin shall delete any violation which is reported as  explicit content on the system.
+
+### Requirement7 : Violation Comment and Like Requirements 
+**Req7.1 :** The participant shall comment to any existing violation. Comment shall contain following fields : 
+``` 
+- the participant’s username 
+- comment content
+- comment media (image, video , audio (it can be changed according to type of violation))
+- comment date
+```
+
+**Req7.2 :** The participant shall display all comments related with any existing violation.
+
+**Req7.3 :** The participant shall like any violation. 
+
+**Req7.4 :** The participant shall display number of likes related with any existing violation.
+
+
+### Requirement8 : Build Watchlist Requirements
+**Req8.1 :**  The participant shall follow any specific violation. 
+
+**Req8.2 :**  The system shall notify the participant when the participant’s following violations are changed via push notification.  
+
+**Req8.3 :**  The participant shall list watchlist and see details of following violations which are defined in [Requirement5 : Display Violation Requirements] (#requirement5--display-violation-requirements)
+
+
+### Requirement9 : User Requirements
+**Req9.1 :**  The participant shall update or edit her/his profile information. 
+``` 
+- username 
+- profile photo
+- full name 
+- gender
+- birthday 
+```
+**Req9.2 :**  The participant shall display all profile information about himself/herself. 
+
+**Req9.3 :**  The participant shall connect social media accounts 
+``` 
+- facebook
+- twitter
+- google plus 
+```
+
+**Req9.4 :**  The participant shall see his/her own history.   
+* Closed violation list provided by participant
+* Open violation list provided by participant
