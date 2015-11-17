@@ -18,7 +18,9 @@
 
 ## Definitions : 
 **Req :** Requirement
+
 **Pri :** Priority
+
 Fields that are marked with a * are mandatory
 
 **Prioritization of requirements :**
