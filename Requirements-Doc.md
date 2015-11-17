@@ -124,11 +124,11 @@ These fields are common for all types of violation.
 	
 **Req2.2.1 :** The participant shall provide following information in order to create a new "Kaldırım Ranpaları" violation. 
 ``` 
-		- slope - _shall be max 1/12._ 
-		- width - _shall be minimum 915mm_ 
-		- surface coating problem - _shall be yes or no_
-		- image * 
-		- video 
+- slope - _shall be max 1/12._ 
+- width - _shall be minimum 915mm_ 
+- surface coating problem - _shall be yes or no_
+- photo * 
+- video 
 ```
 **Req2.2.2 :** The participant shall provide following information in order to create a new _"Mimari Engeller "_ violation. 
 ``` 
@@ -197,7 +197,7 @@ These fields are common for all types of violation.
 
 
 ### Requirement3 : Update Violation Requirements
-**Req 3.1 :** The participant shall edit all information about any existing violation or add missing fields.
+**Req3.1 :** The participant shall edit all information about any existing violation or add missing fields.
 ``` 
 - title*   
 - type * 
@@ -221,13 +221,82 @@ These fields are common for all types of violation.
 		-fixed
 		-not fixed
 		-not violation
-- all specific fields of each type of violation which are defined in Req2.1.X sections
+- all specific fields of each type of violation which are defined in Req2.2.X sections
 ```
 
-**Req 3.2 :** The system shall provide _"last update"_ and _"last updater"_ information to the participant.   
+**Req3.2 :** The system shall provide _"last update"_ and _"last updater"_ information to the participant.   
      
-**Req 3.4 :** The participant shall change status. There shall not be any constraint between violation’s status. 
+**Req3.3 :** The participant shall change status. There shall not be any constraint between violation’s status. 
 
-**Req 3.5 :** The participant shall provide violation media (photo, video or audio , it can be changed according to type of violation) while changing a violation’s status as fixed.  The system shall not allow the participant to set fixed unless he/she upload a media.   
+**Req3.4 :** The participant shall provide violation media (photo, video or audio , it can be changed according to type of violation) while changing a violation’s status as fixed.  The system shall not allow the participant to set fixed unless he/she upload a media.   
 
-(Required media according to types of violation information is provided Req2.1.X sections)  
+(Required media according to types of violation information is provided in Req2.2.X sections)  
+
+
+
+### Requirement4 : List/Search Violation Requirements
+**Req4.1 :** The participant shall list nearby violations (nearby 10 km.) on mobile and web applications. 
+
+**Req4.2 :** The participant shall search violations according to following criteria : 
+``` 
+- location
+- title
+- type
+- status
+- date
+- danger level
+- tag
+- rank (number of like)
+```
+
+**Req4.3 :** The list of violation shall contain these following violation’s attribute : 
+``` 
+- Title
+- Media thumbnail 
+- Type
+- Date
+- Location
+- Number of like (rank)
+- Number of comment
+- tags 
+```
+
+**Req4.4 :** The participant shall like  or follow the violation in list interface on mobile and web applications.   
+
+**Req4.5 :** The participant shall display selected violation’s details by clicking list on mobile and web applications.
+
+
+### Requirement5 : Display Violation Requirements
+**Req5.1 :** The participant shall see all details about any violation. Following information shall be provided to the participant on mobile&web applications : 
+``` 
+- title  
+- type 
+- description
+- violation media (photo, video, audio) 
+- dangerLevel  
+- frequency of occurrence   
+- tags 
+- latitude  
+- longitude 
+- address
+- status 
+- all specific fields of each type of violation which are defined in Req2.2.X sections.
+- ranks (number of like)
+- comments 
+	- comments provider
+	- comments content 
+	- comment date
+	- comment media
+```
+
+**Req5.2 :**  Display violation interface on mobile and web applications shall allow to enter comment or like violation . Comments and like operations requirements are given at [TODO]
+
+
+**Req5.3 :**  Display violation interface on mobile and web applications shall allow to edit violation. Update violation given in [Requirement3 : Update Violation Requirements](#requirement3)
+
+**Req5.4 :** Display violation interface on mobile and web applications shall allow to delete violation according to details in [TODO]
+
+**Req5.5 :** Display violation interface on mobile and web applications shall allow to follow violation.
+
+**Req5.6 :** Display violation interface on mobile and web applications shall allow to share violation on social media platforms. 
+
