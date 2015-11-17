@@ -4,42 +4,35 @@
 3. [Requirements](#assumptions)
   1. [Requirement1 : Sign In/Sign Up Requirements](#requirement1--sign-insign-up-requirements)
   2. [Requirement2 : Create Violation Requirements](#requirement2--create-violation-requirements)
-  2. [Requirement2 : Create Violation Requirements](#requirement2--create-violation-requirements)
-  2. [Requirement2 : Create Violation Requirements](#requirement2--create-violation-requirements)
-  2. [Requirement2 : Create Violation Requirements](#requirement2--create-violation-requirements)
-  2. [Requirement2 : Create Violation Requirements](#requirement2--create-violation-requirements)
+  3. [Requirement3 : Update Violation Requirements](#requirement3--update-violation-requirements)
+  4. [Requirement4 : List/Search Violation Requirements](#requirement4--listsearch-violation-requirements)
+  5. [Requirement5 : Display Violation Requirements](#requirement5--display-violation-requirements)
+  6. [Requirement6 : Delete Violation Requirements](#requirement6--delete-violation-requirements)
+  7. [Requirement7 : Violation Comment and Like Requirements](#requirement7--violation-comment-and-like-requirements)
+  8. [Requirement8 : Build Watchlist Requirements](#requirement8--build-watchlist-requirements)
+  9. [Requirement9 : User Requirements](#requirement9--user-requirements)
 
-
-
-1. Item 1
-  1. A corollary to the above item.
-  2. Yet another point to consider.
-
-           1. A nested numbered list
-           2. Which is numbered
-  1. 
-  2. 
--[Requirement3 : Update Violation Requirements](#requirement3--update-violation-requirements)
--[Requirement4 : List/Search Violation Requirements](#requirement4--listsearch-violation-requirements)
--[Requirement5 : Display Violation Requirements](#requirement5--display-violation-requirements)
--[Requirement6 : Delete Violation Requirements](#requirement6--delete-violation-requirements)
--[Requirement7 : Violation Comment and Like Requirements](#requirement7--violation-comment-and-like-requirements)
--[Requirement8 : Build Watchlist Requirements](#requirement8--build-watchlist-requirements)
--
-***
-[Requirement9 : User Requirements](#requirement9--user-requirements)
 
 ## Introduction : 
 
 
 ## Definitions : 
 **Req :** Requirement
+**Pri :** Priority
 Fields that are marked with a * are mandatory
+
+**Prioritization of requirements :**
+```
+AM: Absolute must
+M : Must
+NH : Nice to have 
+```
+
 
 ## Requirements : 
 ### Requirement1 : Sign In/Sign Up Requirements
 
-**Req1.1 :** The participant will create a new user on mobile & web applications and will fill out a form containing the following information in order to create a new user.  
+**Req1.1 :** The participant will create a new user on mobile & web applications and will fill out a form containing the following information in order to create a new user.  **_Pri : AM_**
 ```          
 -email *   
      - Email shall be unique for each user
@@ -52,26 +45,25 @@ Fields that are marked with a * are mandatory
      - Password field in mobile and web UI shall display in secure mode. 
 ```
 
-**Req1.2 :** Email verification shall be done by sending a confirmation email to email address which is provided by participant. 
+**Req1.2 :** Email verification shall be done by sending a confirmation email to email address which is provided by participant.  **_Pri : M_**
      -System shall send an email to participant’s email address with a web link and random character string.Unless participant verify email account , create user process shall not be completed and participant shall not login to system. 
 
    
-**Req1.3 :** Participant shall login to system on mobile&web applications.  
-Following information shall be filled to login operation.
+**Req1.3 :** Participant shall login to system on mobile&web applications.Following information shall be filled to login operation. **_Pri : AM_**
 ``` 
 username *   
 password *  
 ```
 
-**Req1.4 :** Mobile and web applications’s login interfaces shall provide a “Remember me” button to participant.  
+**Req1.4 :** Mobile and web applications’s login interfaces shall provide a “Remember me” button to participant.  **_Pri : M_**
 	  * If participant check “Remember me” button, applications will store participant’s username and password information to use in next login operations automatically.
                  - If automatic login operation fails, application shall return to login interface and request participant’s information again. 
 	  * If participant does not check “Remember me” button, system will need username and password information to execute login process and will show login interfaces when participant launch applications (mobile&web) at every turn.
 		    
-**Req1.5 :** The system shall provide “forgot password” service to the participant.   
+**Req1.5 :** The system shall provide “forgot password” service to the participant.   **_Pri : M_**
 	Login interface on web and mobile applications shall contain “forgot password” button and when the participant click the button, the system shall send an email which includes a new generated password. 
 
-**Req1.6 :** The participant shall change his/her own password by using mobile and web applications.     
+**Req1.6 :** The participant shall change his/her own password by using mobile and web applications. **_Pri : M_**    
       Following fields shall be filled out : 
 ``` 
 - old password * 
@@ -83,7 +75,7 @@ password *
 
 
 ### Requirement2 : Create Violation Requirements
-**Req2.1 :** The participant shall create a new violation on mobile and web applications and shall fill out a form containing the following information in order to create a new violation :   
+**Req2.1 :** The participant shall create a new violation on mobile and web applications and shall fill out a form containing the following information in order to create a new violation :   **_Pri : AM_**
     
 These fields are common for all types of violation.   
 ``` 
@@ -135,7 +127,7 @@ These fields are common for all types of violation.
 		-not violation
 ```
 
-**Req2.2 :**  The participant shall create following types of violation :  
+**Req2.2 :**  The participant shall create following types of violation :  **_Pri : AM_**
 
 ``` 
 1. Kaldırım ranpaları   
@@ -229,7 +221,7 @@ These fields are common for all types of violation.
 
 
 ### Requirement3 : Update Violation Requirements
-**Req3.1 :** The participant shall edit all information about any existing violation or add missing fields.
+**Req3.1 :** The participant shall edit all information about any existing violation or add missing fields. **_Pri : AM_**
 ``` 
 - title*   
 - type * 
@@ -256,20 +248,20 @@ These fields are common for all types of violation.
 - all specific fields of each type of violation which are defined in Req2.2.X sections
 ```
 
-**Req3.2 :** The system shall provide _"last update"_ and _"last updater"_ information to the participant.   
+**Req3.2 :** The system shall provide _"last update"_ and _"last updater"_ information to the participant.   **_Pri : AM_**
      
-**Req3.3 :** The participant shall change status. There shall not be any constraint between violation’s status. 
+**Req3.3 :** The participant shall change status. There shall not be any constraint between violation’s status. **_Pri : AM_**
 
-**Req3.4 :** The participant shall provide violation media (photo, video or audio , it can be changed according to type of violation) while changing a violation’s status as fixed.  The system shall not allow the participant to set fixed unless he/she upload a media.   
+**Req3.4 :** The participant shall provide violation media (photo, video or audio , it can be changed according to type of violation) while changing a violation’s status as fixed.  The system shall not allow the participant to set fixed unless he/she upload a media.   **_Pri : AM_**
 
 (Required media according to types of violation information is provided in Req2.2.X sections)  
 
 
 
 ### Requirement4 : List/Search Violation Requirements
-**Req4.1 :** The participant shall list nearby violations (nearby 10 km.) on mobile and web applications. 
+**Req4.1 :** The participant shall list nearby violations (nearby 10 km.) on mobile and web applications. **_Pri : AM_**
 
-**Req4.2 :** The participant shall search violations according to following criteria : 
+**Req4.2 :** The participant shall search violations according to following criteria : **_Pri : AM_**
 ``` 
 - location
 - title
@@ -281,7 +273,7 @@ These fields are common for all types of violation.
 - rank (number of like)
 ```
 
-**Req4.3 :** The list of violation shall contain these following violation’s attribute : 
+**Req4.3 :** The list of violation shall contain these following violation’s attribute : **_Pri : AM_**
 ``` 
 - Title
 - Media thumbnail 
@@ -293,13 +285,13 @@ These fields are common for all types of violation.
 - tags 
 ```
 
-**Req4.4 :** The participant shall like  or follow the violation in list interface on mobile and web applications.   
+**Req4.4 :** The participant shall like  or follow the violation in list interface on mobile and web applications.  **_Pri : NH_** 
 
-**Req4.5 :** The participant shall display selected violation’s details by clicking list on mobile and web applications.
+**Req4.5 :** The participant shall display selected violation’s details by clicking list on mobile and web applications. **_Pri : AM_** 
 
 
 ### Requirement5 : Display Violation Requirements
-**Req5.1 :** The participant shall see all details about any violation. Following information shall be provided to the participant on mobile&web applications : 
+**Req5.1 :** The participant shall see all details about any violation. Following information shall be provided to the participant on mobile&web applications :  **_Pri : AM_** 
 ``` 
 - title  
 - type 
@@ -321,16 +313,16 @@ These fields are common for all types of violation.
 	- comment media
 ```
 
-**Req5.2 :**  Display violation interface on mobile and web applications shall allow to enter comment or like violation . Comments and like operations requirements are given at [TODO]
+**Req5.2 :**  Display violation interface on mobile and web applications shall allow to enter comment or like violation . Comments and like operations requirements are given at [TODO] **_Pri : M_** 
 
 
-**Req5.3 :**  Display violation interface on mobile and web applications shall allow to edit violation. Update violation given in [Requirement3 : Update Violation Requirements](#requirement3--update-violation-requirements)
+**Req5.3 :**  Display violation interface on mobile and web applications shall allow to edit violation. Update violation given in [Requirement3 : Update Violation Requirements](#requirement3--update-violation-requirements) **_Pri : AM_** 
 
-**Req5.4 :** Display violation interface on mobile and web applications shall allow to delete violation according to details in [TODO]
+**Req5.4 :** Display violation interface on mobile and web applications shall allow to delete violation according to details in [TODO] **_Pri : NH_** 
 
-**Req5.5 :** Display violation interface on mobile and web applications shall allow to follow violation.
+**Req5.5 :** Display violation interface on mobile and web applications shall allow to follow violation. **_Pri : NH_** 
 
-**Req5.6 :** Display violation interface on mobile and web applications shall allow to share violation on social media platforms. 
+**Req5.6 :** Display violation interface on mobile and web applications shall allow to share violation on social media platforms.  **_Pri : NH_** 
 
 
 
