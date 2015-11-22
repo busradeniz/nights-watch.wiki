@@ -11,11 +11,12 @@
   7. [Requirement7 : Delete Violation Requirements](#requirement7--delete-violation-requirements)
   8. [Requirement8 : Violation Comment and Like Requirements](#requirement8--violation-comment-and-like-requirements)
   9. [Requirement9 : Build Watchlist Requirements](#requirement9--build-watchlist-requirements)
-  10. [Requirement10 : User Operations Requirements](#requirement10--user-requirements)
-
+  10. [Requirement10 : User Operations Requirements](#requirement10--user-operations-requirements)
+  11. [Requirement11 : Violation Reporting](#requirement11--violation-reporting)
+  12. [Requirement12 : Administration Operation Requirements](#requirement12--administration-operation-requirements)
 
 ## Introduction : 
-
+Night's Watch is an application which provides a platform where users can report violations in their environment and update/follow/comment/like them. The goal of this documentation is comprehensively explain Night's Watch system requirements. 
 
 ## Definitions : 
 **Req :** Requirement
@@ -339,14 +340,15 @@ These fields are common for all groups of violation.
 
 
 ### Requirement7 : Delete Violation Requirements
-**Req7.1 :** The system shall not allow to delete any violation on mobile and web applications.   
+**Req7.1 :** The system shall not allow to delete any violation on mobile and web applications.  **_Pri : NH_**  
   
-**Req7.2 :** The participant shall be able to delete her/his own violation in 10 minutes after creating it. 
+**Req7.2 :** The participant shall be able to delete her/his own violation in 10 minutes after creating it.  **_Pri : NH_** 
 
-**Req7.3 :** The Admin shall delete any violation which is reported as  explicit content on the system.
+**Req7.3 :** The Admin shall delete any violation which is reported as  explicit content on the system.  **_Pri : AM_** 
 
 ### Requirement8 : Violation Comment and Like Requirements 
-**Req8.1 :** The participant shall comment to any existing violation. Comment shall contain following fields : 
+**Req8.1 :** The participant shall comment to any existing violation on mobile and web applications.  **_Pri : AM_** 
+Comment shall contain following fields :  
 ``` 
 - comment owner
 - comment content
@@ -354,25 +356,25 @@ These fields are common for all groups of violation.
 - comment date
 ```
 
-**Req8.2 :** The participant shall display all comments related with any existing violation.
+**Req8.2 :** The participant shall display all comments related with any existing violation. **_Pri : AM_**
 
-**Req8.3 :** The participant shall like any violation. 
+**Req8.3 :** The participant shall like any violation.  **_Pri : AM_**
 
-**Req8.4 :** The participant shall display number of likes related with any existing violation.
+**Req8.4 :** The participant shall display number of likes related with any existing violation. **_Pri : M_**
 
 
 ### Requirement9 : Build Watchlist Requirements
-**Req9.1 :**  The participant shall follow any specific violation. 
+**Req9.1 :**  The participant shall follow any specific violation on mobile and web applications.  **_Pri : NH_**
 
-**Req9.2 :**  The system shall notify the participant when the participant’s following violations are changed via push notification.  
+**Req9.2 :**  The system shall notify the participant when the participant’s following violations are changed via push notification.    **_Pri : NH_**
 
-**Req9.3 :**  The participant shall list watchlist and see details of following violations which are defined in [Requirement6 : Display Violation Requirements] (#requirement6--display-violation-requirements)
+**Req9.3 :**  The participant shall list watchlist and see details of following violations which are defined in [Requirement6 : Display Violation Requirements] (#requirement6--display-violation-requirements)   **_Pri : NH_**
 
-**Req9.4 :**  The participant shall unfollow any violation which is already followed by the participant at any time. 
+**Req9.4 :**  The participant shall unfollow any violation which is already followed by the participant at any time.   **_Pri : NH_**
 
 
 ### Requirement10 : User Operations Requirements
-**Req10.1 :**  The participant shall update or edit her/his profile information. 
+**Req10.1 :**  The participant shall update or edit her/his profile information on mobile and web applications.  **_Pri : AM_**
 ``` 
 - username 
 - profile photo
@@ -381,19 +383,45 @@ These fields are common for all groups of violation.
 - birthday 
 - short bio 
 ```
-**Req10.2 :**  The participant shall display all profile information about himself/herself. 
+**Req10.2 :**  The participant shall display all profile information about himself/herself.  **_Pri : AM_**
 
-**Req10.3 :**  The participant shall connect social media accounts 
+**Req10.3 :**  The participant shall connect social media accounts.  **_Pri : NH_**
 ``` 
 - facebook
 - twitter
 - google plus 
 ```
 
-**Req10.4 :**  The participant shall display his/her own history.   
+**Req10.4 :**  The participant shall display his/her own history on mobile and web applications.   **_Pri : M_** 
 
   * Closed violation list provided by participant
 
   * Open violation list provided by participant
 
-**Req10.5 :**  The participant shall display his/her watchlist 
+**Req10.5 :**  The participant shall display his/her watchlist.  **_Pri : NH_** 
+
+
+### Requirement11 : Violation Reporting 
+**Req11.1 :**  The participant shall display graphical report on mobile and web applications.  **_Pri : NH_** 
+Criterias will be : 
+
+``` 
+- group
+- status
+- date
+- danger level
+- tag
+- rank (number of like)
+```
+
+### Requirement12 : Administration Operation Requirements
+**Req12.1 :**  The participant shall report abuses via using mobile and web applications.  **_Pri : NH_**
+
+**Req12.2 :**  The admin shall display all abuse report and edit/remove relevant violations.  **_Pri : NH_**
+
+ 
+
+
+
+
+
