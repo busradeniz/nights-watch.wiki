@@ -402,6 +402,8 @@ Comment shall contain following fields :
 
 **Req10.6 :**  The participant shall change existing password on mobile and web applications.  **_Pri : AM_**
 
+**Req10.7 :**  The participant shall logout from the system on mobile and web applications.  **_Pri : AM_**
+
 
 ### Requirement11 : Violation Reporting 
 **Req11.1 :**  The participant shall display graphical report on mobile and web applications.  **_Pri : NH_** 
