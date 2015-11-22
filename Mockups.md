@@ -1,20 +1,20 @@
 # Mobile App Mockups
 
 ## Sign In/ Sign Up Screens
-![](http://www.busradeniz.com/wp-content/uploads/2015/09/Sign-In_Sign-Up-Screens.png)
+![](http://www.busradeniz.com/wp-content/uploads/2015/09/sign_in_sign_up_screens.png)
 
 ## Home & List Violation Screen
-![](http://www.busradeniz.com/wp-content/uploads/2015/09/Home-Screen.png)
+![](http://www.busradeniz.com/wp-content/uploads/2015/09/list_violation.png)
 
 ## Display Violation Screen
-![](http://www.busradeniz.com/wp-content/uploads/2015/09/Display-Violation.png)
+![](http://www.busradeniz.com/wp-content/uploads/2015/09/display_violation.png)
 
 ## New /Edit Violation Screen
-![](http://www.busradeniz.com/wp-content/uploads/2015/09/New_Edit-Violation.png)
+![](http://www.busradeniz.com/wp-content/uploads/2015/09/new_edit_violation.png)
 
 ## My Violations/ My Watchlist Screen
-![](http://www.busradeniz.com/wp-content/uploads/2015/09/My-Violations_My-WatchList.png)
+![](http://www.busradeniz.com/wp-content/uploads/2015/09/my_violations_my-_watchList.png)
 
 ## User Profile Screens
-![](http://www.busradeniz.com/wp-content/uploads/2015/09/Profile.png)
+![](http://www.busradeniz.com/wp-content/uploads/2015/09/user_profile.png)
 
