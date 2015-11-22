@@ -400,6 +400,8 @@ Comment shall contain following fields :
 
 **Req10.5 :**  The participant shall display his/her watchlist.  **_Pri : NH_** 
 
+**Req10.6 :**  The participant shall change existing password on mobile and web applications.  **_Pri : AM_**
+
 
 ### Requirement11 : Violation Reporting 
 **Req11.1 :**  The participant shall display graphical report on mobile and web applications.  **_Pri : NH_** 
@@ -420,7 +422,6 @@ Criterias will be :
 **Req12.2 :**  The admin shall display all abuse report and edit/remove relevant violations.  **_Pri : NH_**
 
  
-
 
 
 
