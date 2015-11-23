@@ -10,7 +10,7 @@
 ![](http://www.busradeniz.com/wp-content/uploads/2015/09/display_violation.png)
 
 ## New /Edit Violation Screen
-![](http://www.busradeniz.com/wp-content/uploads/2015/09/new_edit_violation.png)
+![](http://www.busradeniz.com/wp-content/uploads/2015/09/new_edit_vio.png)
 
 ## My Violations/ My Watchlist Screen
 ![](http://www.busradeniz.com/wp-content/uploads/2015/09/my_violations_my-_watchList.png)
