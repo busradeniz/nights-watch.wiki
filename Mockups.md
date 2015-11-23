@@ -18,3 +18,25 @@
 ## User Profile Screens
 ![](http://www.busradeniz.com/wp-content/uploads/2015/09/user_profile.png)
 
+
+
+# Web App Mockups
+
+## Sign In/ Sign Up Screens
+![](http://www.busradeniz.com/wp-content/uploads/2015/09/web_sign_in_sign_up_screens.png)
+
+## Home & List Violation Screen
+![](http://www.busradeniz.com/wp-content/uploads/2015/09/web_list_violation_screen.png)
+
+## Display Violation Screen
+![](http://www.busradeniz.com/wp-content/uploads/2015/09/web_display_violation.png)
+
+## New /Edit Violation Screen
+![](http://www.busradeniz.com/wp-content/uploads/2015/09/web_new_edit_violation.png)
+
+## My Violations/ My Watchlist Screen
+![](http://www.busradeniz.com/wp-content/uploads/2015/09/web_history_watchlist-screen.png)
+
+## User Profile Screens
+![](http://www.busradeniz.com/wp-content/uploads/2015/09/web_user_profile.png)
+
