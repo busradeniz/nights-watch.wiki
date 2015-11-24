@@ -1,11 +1,11 @@
 # Overall System Architecture 
 System architecture will be client-server architecture. 
 
-![Overall System Architecture](http://www.busradeniz.com/wp-content/uploads/2015/11/server_client.png)
+![Overall System Architecture](http://www.busradeniz.com/wp-content/uploads/2015/09/overall_architecture.png)
 
 
 # Server Software Architecture
-![Server Software Architecture Diagram](http://www.busradeniz.com/wp-content/uploads/2015/11/server.png)
+![Server Software Architecture Diagram](http://www.busradeniz.com/wp-content/uploads/2015/09/server_architecture.png)
 
 
 ## Design Principles for Server Software
@@ -58,7 +58,7 @@ Server software has 4 main layers and each of them have a group of modules which
 For client side, web and mobile applications, Model View Controller architecure will be applied. This type of architecture is applicable for both web and mobile sides so they have common architecture in order to simplify maintance.
 
 
-![Clients Software Architecture Diagram](http://www.busradeniz.com/wp-content/uploads/2015/11/client.png)
+![Clients Software Architecture Diagram](http://www.busradeniz.com/wp-content/uploads/2015/09/client_architecture.png)
 
 ## Design Principles for Client Software
 
