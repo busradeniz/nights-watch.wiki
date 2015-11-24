@@ -63,3 +63,6 @@ For client side, web and mobile applications, Model View Controller architecure 
 ## Design Principles for Client Software
 
 
+
+# Entity-Relationship Database Diagram 
+![](http://www.busradeniz.com/wp-content/uploads/2015/09/nightswatch_db.png)
